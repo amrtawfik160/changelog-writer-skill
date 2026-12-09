@@ -1,3 +1,6 @@
+<!-- moved-to-skills -->
+> **This repository has moved.** The skill now lives in [`amrtawfik160/skills`](https://github.com/amrtawfik160/skills/tree/main/skills/changelog-writer). This repository is archived and no longer updated. Install with `npx skills add amrtawfik160/skills --skill changelog-writer`.
+
 # Changelog writer skill
 
 An agent skill that writes clean, user-facing changelogs and release notes. Give it a commit range, a list of merged pull requests or rough notes, and it writes one dated entry per release: a short headline, then New, Improved, Fixed and Removed groups in plain present-tense sentences that name what people see on screen. It leaves out refactors, dependency bumps, CI and anything else nobody using the product can notice.
